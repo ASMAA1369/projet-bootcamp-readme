@@ -50,7 +50,9 @@ Suivre des cours complémentaires et approfondir mes compétences :
 🛠️ Compétences acquises pendant le Bootcamp :
 
         - Langages : JavaScript (ES6+), React, Node.js, Express, HTML, CSS 
+
         - Framework : Front-end : React, Angular / Back-end : Express.js, Spring Boot
+        
         - Cap et préparation à la réussite professionnelle : Nous avons également suivi une préparation au monde professionnel comprenant des préparations d’entretiens, la création et l’optimisation de comptes LinkedIn, la rédaction de CV pratique et propre, ainsi qu’une initiation à la méthodologie agile SCRUM pour un bon fonctionnement en entreprise.
 
         - Gestion de l'état : Hooks React, Context API, Redux.
